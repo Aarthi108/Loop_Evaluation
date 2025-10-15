@@ -1,0 +1,6 @@
+ Task: "Offline mode" verified in "In Progress"
+   ➤ Tag "Feature" verified inside "Offline mode"
+   ➤ Tag "High Priority" verified inside "Offline mode"
+   ➤ Tags: Feature, High Priority
+✅ Verification successful!
+
